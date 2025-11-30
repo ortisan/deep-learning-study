@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Type checkers / linters
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pylint.d/
+.tox/
+
+# Jupyter
+.ipynb_checkpoints/
+profile_default/
+
+# IDE / Editor
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Caches
+.cache/
+
+# Project artifacts
+logs/
+outputs/
+artifacts/
+checkpoints/
+models/
+data/
+
+# UV / Python version tools
+.python-version
+# Note: keep uv.lock tracked – do not ignore
